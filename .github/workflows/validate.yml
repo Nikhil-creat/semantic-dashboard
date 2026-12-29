@@ -1,0 +1,10 @@
+name: validate
+on: [push, pull_request]
+jobs:
+  html:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          npm install --no-save vnu-jar
+          java -jar node_modules/vnu-jar/build/dist/vnu.jar --errors-only *.html

@@ -10,4 +10,10 @@ Skip link, `aria-current`, table captions and scope, labels, fieldsets, native v
 
 ## Run
 `python -m http.server 8000` then open http://localhost:8000
-Data is sample data and is not saved.
+Employee data is sample data; added rows are saved in this browser only.
+
+## Add-ons
+- Search, sort and CSV export for the employee table
+- Saved rows (localStorage) and a light/dark theme toggle
+- GitHub REST API integration showing latest repositories
+- GitHub Actions workflow that validates the HTML

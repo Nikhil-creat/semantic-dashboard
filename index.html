@@ -7,10 +7,11 @@
 <title>Overview | OpsDesk</title>
 <link rel="stylesheet" href="assets/style.css">
 <script type="module" src="components/app.js"></script>
+<script type="module" src="components/extras.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><strong>OpsDesk</strong><nav aria-label="Primary"><ul><li><a href="index.html" aria-current="page">Overview</a></li><li><a href="employees.html">Employees</a></li><li><a href="settings.html">Settings</a></li></ul></nav></header>
+<header><strong>OpsDesk</strong><nav aria-label="Primary"><ul><li><a href="index.html" aria-current="page">Overview</a></li><li><a href="employees.html">Employees</a></li><li><a href="settings.html">Settings</a></li></ul></nav><button type="button" id="theme">Switch theme</button></header>
 <div class="layout">
 <main id="main" tabindex="-1">
 <h1>Overview</h1>
@@ -25,6 +26,9 @@
 <thead><tr><th scope="col">Date</th><th scope="col">Activity</th></tr></thead>
 <tbody><tr><td><time datetime="2026-12-28">28 Dec</time></td><td>Audit report added</td></tr>
 <tr><td><time datetime="2026-12-27">27 Dec</time></td><td>Profile updated</td></tr></tbody></table></div></section>
+<section aria-labelledby="gh"><h2 id="gh">Latest GitHub repositories</h2>
+<p id="gh-status" role="status">Loading repositories…</p>
+<ul id="repos"></ul></section>
 </main>
 <aside aria-labelledby="side"><h2 id="side">Quick links</h2><ul><li><a href="employees.html">Manage employees</a></li><li><a href="settings.html">Update profile</a></li></ul></aside>
 </div>
