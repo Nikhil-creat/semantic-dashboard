@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Settings page of an accessible enterprise dashboard.">
+<title>Settings | OpsDesk</title>
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="components/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><strong>OpsDesk</strong><nav aria-label="Primary"><ul><li><a href="index.html">Overview</a></li><li><a href="employees.html">Employees</a></li><li><a href="settings.html" aria-current="page">Settings</a></li></ul></nav></header>
+<div class="layout">
+<main id="main" tabindex="-1">
+<h1>Settings</h1>
+<form id="profile" action="settings.html" method="get">
+<fieldset><legend>Profile</legend>
+<label for="full">Full name</label><input id="full" name="full" required autocomplete="name">
+<label for="mail">Email</label><input id="mail" name="mail" type="email" required autocomplete="email">
+<label for="phone">Phone (10 digits)</label><input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" autocomplete="tel" aria-describedby="hint">
+<small id="hint">Digits only, for example 9876543210.</small>
+</fieldset>
+<fieldset><legend>Notifications</legend>
+<label class="row"><input type="radio" name="notify" value="email" checked required> Email</label>
+<label class="row"><input type="radio" name="notify" value="none"> None</label>
+</fieldset>
+<button type="submit">Save profile</button>
+<p id="status" role="status"></p>
+</form>
+</main>
+<aside aria-labelledby="side"><h2 id="side">Quick links</h2><ul><li><a href="employees.html">Manage employees</a></li><li><a href="settings.html">Update profile</a></li></ul></aside>
+</div>
+<footer><p>OpsDesk, built by Nikhil Chary Sriramoju</p></footer>
+</body>
+</html>

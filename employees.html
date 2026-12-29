@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Employees page of an accessible enterprise dashboard.">
+<title>Employees | OpsDesk</title>
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="components/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><strong>OpsDesk</strong><nav aria-label="Primary"><ul><li><a href="index.html">Overview</a></li><li><a href="employees.html" aria-current="page">Employees</a></li><li><a href="settings.html">Settings</a></li></ul></nav></header>
+<div class="layout">
+<main id="main" tabindex="-1">
+<h1>Employees</h1>
+<section aria-labelledby="dir"><h2 id="dir">Directory</h2>
+<button type="button" id="open">Add employee</button>
+<p id="status" role="status"></p>
+<div class="scroll"><table><caption>Employee list (sample data)</caption>
+<thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Email</th></tr></thead>
+<tbody id="rows"><tr><th scope="row">Asha Rao</th><td>Developer</td><td>asha@example.com</td></tr><tr><th scope="row">Ravi Kumar</th><td>Designer</td><td>ravi@example.com</td></tr><tr><th scope="row">Meena Devi</th><td>Tester</td><td>meena@example.com</td></tr></tbody></table></div></section>
+<dialog id="modal" aria-labelledby="mt">
+<h2 id="mt">Add employee</h2>
+<form id="add" method="dialog">
+<label for="name">Name</label><input id="name" name="name" required minlength="2" autocomplete="name">
+<label for="role">Role</label><select id="role" name="role" required><option value="">Choose a role</option><option>Developer</option><option>Designer</option><option>Tester</option></select>
+<label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email">
+<button type="submit">Save</button> <button type="button" id="close">Cancel</button>
+</form>
+</dialog>
+</main>
+<aside aria-labelledby="side"><h2 id="side">Quick links</h2><ul><li><a href="employees.html">Manage employees</a></li><li><a href="settings.html">Update profile</a></li></ul></aside>
+</div>
+<footer><p>OpsDesk, built by Nikhil Chary Sriramoju</p></footer>
+</body>
+</html>
